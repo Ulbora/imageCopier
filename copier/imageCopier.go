@@ -38,3 +38,8 @@ func (i *ImageFile) CopyImage(fromDir string, toDir, name string) {
 	}
 
 }
+
+// New New
+func (i *ImageFile) New() ImageCopier {
+	return i
+}
